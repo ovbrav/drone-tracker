@@ -1,0 +1,62 @@
+[
+ {
+  "name": "magiclab24",
+  "file": "dronetrack_magiclab24.webm",
+  "title": "MagicLab - 24 Drone Flight.webm",
+  "author": "Marco Tempest",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MagicLab_-_24_Drone_Flight.webm",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/MagicLab_-_24_Drone_Flight.webm/MagicLab_-_24_Drone_Flight.webm.480p.vp9.webm",
+  "used_for": "demo.gif, real-clip eval, sprites"
+ },
+ {
+  "name": "makerfaire",
+  "file": "dronetrack_makerfaire.webm",
+  "title": "RC Drone bot at Mini Maker Faire in Tyler.oggtheora.ogv",
+  "author": "Paul M. Budd",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:RC_Drone_bot_at_Mini_Maker_Faire_in_Tyler.oggtheora.ogv",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/RC_Drone_bot_at_Mini_Maker_Faire_in_Tyler.oggtheora.ogv/RC_Drone_bot_at_Mini_Maker_Faire_in_Tyler.oggtheora.ogv.480p.vp9.webm",
+  "used_for": "demo-sky.gif, real-clip eval, sprites, cloudy plate"
+ },
+ {
+  "name": "hawk_drone",
+  "file": "dronetrack_hawk_drone.webm",
+  "title": "Hawk attacks drone.webm",
+  "author": "Michael deAgonia",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hawk_attacks_drone.webm",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/Hawk_attacks_drone.webm/Hawk_attacks_drone.webm.480p.vp9.webm",
+  "used_for": "no-drone false-alarm check, terrain plate"
+ },
+ {
+  "name": "blm_training",
+  "file": "dronetrack_blm_training.webm",
+  "title": "BLM drone training (34216006294).webm",
+  "author": "BLM Oregon & Washington",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:BLM_drone_training_(34216006294).webm",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0f/BLM_drone_training_%2834216006294%29.webm/BLM_drone_training_%2834216006294%29.webm.480p.vp9.webm",
+  "used_for": "sprites"
+ },
+ {
+  "name": "usgs_takeoff",
+  "file": "dronetrack_usgs_takeoff.webm",
+  "title": "Video of Takeoff (7007215049).webm",
+  "author": "USFWS Mountain Prairie",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Video_of_Takeoff_(7007215049).webm",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Video_of_Takeoff_%287007215049%29.webm/Video_of_Takeoff_%287007215049%29.webm.480p.vp9.webm",
+  "used_for": "sprites"
+ },
+ {
+  "name": "grafen_targets",
+  "file": "dronetrack_grafen_targets.webm",
+  "title": "UAS Aerial Targets at Grafenwoehr Training Area (1024962).webm",
+  "author": "U.S. Army TSAE by Pfc. Qu Ron Elliott-Nguyen",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:UAS_Aerial_Targets_at_Grafenwoehr_Training_Area_(1024962).webm",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/UAS_Aerial_Targets_at_Grafenwoehr_Training_Area_%281024962%29.webm/UAS_Aerial_Targets_at_Grafenwoehr_Training_Area_%281024962%29.webm.480p.vp9.webm",
+  "used_for": "blue-sky plate"
+ }
+]

@@ -1,0 +1,28 @@
+[project]
+name = "dronetrack"
+version = "0.1.0"
+description = "Track drones across video frames with a counter-UAS style console: IDs, flight paths, speed, heading, zone alerts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0" }
+authors = [{ name = "Oliver" }]
+dependencies = ["ultralytics>=8.4", "opencv-python-headless", "numpy", "scipy", "lap", "pillow", "pyyaml"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+dronetrack = "dronetrack.cli:main"
+
+[tool.setuptools]
+packages = ["dronetrack"]
+
+[tool.ruff]
+line-length = 160
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

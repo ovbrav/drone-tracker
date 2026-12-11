@@ -1,0 +1,9 @@
+# Tuned for small, fast drones on a separate tuning suite (see results/benchmark.md).
+name: ByteTrack (drone-tuned)
+tracker_type: bytetrack
+track_high_thresh: 0.15  # first-stage matching also uses weak detections (tiny drones score low)
+track_low_thresh: 0.1   # 0.1-0.15 detections can only extend existing tracks
+new_track_thresh: 0.4   # but a NEW drone ID needs a confident detection
+track_buffer_s: 2.0       # keep a lost drone's ID for 2 s (missed frames, brief occlusion)
+match_thresh: 0.98       # accept matches down to IoU 0.02: tiny boxes barely overlap frame to frame
+fuse_score: true

@@ -1,0 +1,86 @@
+[
+ {
+  "clip": "makerfaire",
+  "start": 0,
+  "end": null,
+  "imgsz": 640,
+  "drones_in_shot": 1,
+  "track_ids": 1,
+  "coverage": 1.0,
+  "frames": 565,
+  "tracking_fps": 33.3,
+  "detect_ms": 29.21,
+  "note": "one drone in a cloudy sky, handheld camera following it",
+  "events": {
+   "NEW": 1,
+   "LOST": 0,
+   "ENTER": 0,
+   "EXIT": 0,
+   "LOITER": 0,
+   "APPROACH": 0
+  }
+ },
+ {
+  "clip": "magiclab24",
+  "start": 89,
+  "end": 107,
+  "imgsz": 1280,
+  "drones_in_shot": 4,
+  "track_ids": 4,
+  "coverage": 0.9805555555555555,
+  "frames": 540,
+  "tracking_fps": 12.7,
+  "detect_ms": 76.99,
+  "note": "four small drones indoors, one shot, slow pan",
+  "events": {
+   "NEW": 4,
+   "LOST": 0,
+   "ENTER": 1,
+   "EXIT": 0,
+   "LOITER": 1,
+   "APPROACH": 0
+  }
+ },
+ {
+  "clip": "magiclab24",
+  "start": 89,
+  "end": 107,
+  "imgsz": 640,
+  "drones_in_shot": 4,
+  "track_ids": 0,
+  "coverage": 0.0,
+  "frames": 540,
+  "tracking_fps": 40.5,
+  "detect_ms": 24.54,
+  "note": "same shot at the detector's default input size",
+  "events": {
+   "NEW": 0,
+   "LOST": 0,
+   "ENTER": 0,
+   "EXIT": 0,
+   "LOITER": 0,
+   "APPROACH": 0
+  }
+ },
+ {
+  "clip": "hawk_drone",
+  "start": 0,
+  "end": null,
+  "imgsz": 640,
+  "drones_in_shot": 0,
+  "track_ids": 0,
+  "coverage": null,
+  "frames": 821,
+  "tracking_fps": 44.1,
+  "detect_ms": 22.55,
+  "note": "no drone in view (filmed from one); a hawk attacks the camera",
+  "events": {
+   "NEW": 0,
+   "LOST": 0,
+   "ENTER": 0,
+   "EXIT": 0,
+   "LOITER": 0,
+   "APPROACH": 0
+  }
+ }
+]

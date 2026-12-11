@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+clips/*.webm
+clips/*.mp4
+clips/dronetrack_credits.json
+runs/
+results/cache/
+results/real/
+*.egg-info/
