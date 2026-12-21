@@ -117,7 +117,9 @@ since a small drone's predicted box often barely overlaps where it really is aft
 ## Try it
 
 ```bash
-pip install -e .                       # Python 3.10+
+git clone https://github.com/ovbrav/drone-tracker && cd drone-tracker
+python3 -m venv .venv && source .venv/bin/activate   # Python 3.10+
+pip install -e ".[dev]"
 python scripts/download_clips.py       # demo clips from Wikimedia Commons (~35 MB) into clips/
 
 # the demo at the top: 4 drones, restricted zone, small-drone mode
